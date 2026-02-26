@@ -61,10 +61,3 @@ I have solid experience ranging from software development and system architectur
   <img src="https://img.shields.io/badge/MATLAB-e20000?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
   <img src="https://img.shields.io/badge/Simulink-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="Simulink" />
 </p>
-
----
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=angelo-mastrangelo&show_icons=true&theme=radical&hide_border=true" alt="Angelo's GitHub Stats" />
-</p>
